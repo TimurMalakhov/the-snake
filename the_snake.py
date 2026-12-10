@@ -1,6 +1,6 @@
 import random
-import pygame
 
+import pygame
 
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480
 GRID_SIZE = 20
@@ -173,3 +173,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    
